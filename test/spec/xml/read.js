@@ -1,14 +1,14 @@
 import { find } from 'min-dash';
 
-import expect from '../../expect';
+import expect from '../../expect.js';
 
 import {
   createModdle
-} from '../../helper';
+} from '../../helper.js';
 
 import {
   fromFile
-} from '../../xml-helper';
+} from '../../xml-helper.js';
 
 
 describe('read', function() {

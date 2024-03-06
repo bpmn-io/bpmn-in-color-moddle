@@ -1,12 +1,12 @@
 import {
   createModdle
-} from '../../helper';
+} from '../../helper.js';
 
 import {
   fromFile,
   toXML,
   validate
-} from '../../xml-helper';
+} from '../../xml-helper.js';
 
 
 describe('roundtrip', function() {

@@ -6,6 +6,11 @@ All notable changes to [bpmn-in-color-moddle](https://github.com/bpmn-io/bpmn-in
 
 ___Note:__ Yet to be released changes appear here._
 
+## 0.2.0
+
+* `CHORE`: turn into ES module
+* `DEPS`: update dependencies
+
 ## 0.1.0
 
 * `FEAT`: init release :tada:
