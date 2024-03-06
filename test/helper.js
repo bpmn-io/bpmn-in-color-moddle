@@ -2,8 +2,7 @@ import fs from 'fs';
 
 import SimpleBpmnModdle from 'bpmn-moddle';
 
-import bpmnInColorSchema from '../resources/bpmn-in-color.json';
-
+import bpmnInColorSchema from 'bpmn-in-color-moddle/resources/bpmn-in-color.json' with { type: 'json' };
 
 export function readFile(filename) {
   return fs.readFileSync(filename, { encoding: 'UTF-8' });
